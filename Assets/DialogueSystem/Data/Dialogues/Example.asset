@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31dce7ba9f035c34cbf9e84256cedc57, type: 3}
+  m_Name: Example
+  m_EditorClassIdentifier: 
+  _identifier: 0
+  _initialNodeIdentifier: 0
+  _nodes:
+  - _identifier: 0
+    _characterImage: {fileID: 0}
+    _replica: Test replica
+    _answers:
+    - _text: The first response option
+      _nextNodeIdentifier: 1
+    - _text: The second response option
+      _nextNodeIdentifier: 2
+    - _text: The third answer option
+      _nextNodeIdentifier: 3
+  - _identifier: 1
+    _characterImage: {fileID: 0}
+    _replica: The first response option is selected
+    _answers: []
+  - _identifier: 2
+    _characterImage: {fileID: 0}
+    _replica: The second response option is selected
+    _answers: []
+  - _identifier: 3
+    _characterImage: {fileID: 0}
+    _replica: The third response option is selected
+    _answers: []
